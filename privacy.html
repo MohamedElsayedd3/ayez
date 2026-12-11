@@ -1,173 +1,156 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>سياسة الخصوصية - Ayez</title>
-    <style>
-        :root {
-            --primary-color: #f59e0b; /* لون مقارب لثيم التطبيق */
-            --bg-color: #f9fafb;
-            --text-color: #1f2937;
-            --card-bg: #ffffff;
-            --border-color: #e5e7eb;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.8;
-            margin: 0;
-            padding: 0;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-
-        .header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .header h1 {
-            color: var(--primary-color);
-            font-size: 2.2rem;
-            margin-bottom: 10px;
-        }
-
-        .content {
-            background-color: var(--card-bg);
-            padding: 30px 40px;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
-            border: 1px solid var(--border-color);
-        }
-
-        section {
-            margin-bottom: 30px;
-        }
-
-        h2 {
-            color: #111827;
-            font-size: 1.3rem;
-            border-bottom: 2px solid #f3f4f6;
-            padding-bottom: 10px;
-            margin-bottom: 15px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        h2::before {
-            content: "";
-            display: inline-block;
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background-color: var(--primary-color);
-        }
-
-        p {
-            margin-bottom: 15px;
-        }
-
-        ul {
-            margin: 0;
-            padding-right: 20px;
-        }
-
-        li {
-            margin-bottom: 10px;
-        }
-
-        strong {
-            color: #374151;
-        }
-
-        @media (max-width: 600px) {
-            .content {
-                padding: 20px;
-            }
-            .container {
-                margin: 20px auto;
-            }
-            .header h1 {
-                font-size: 1.8rem;
-            }
-        }
-    </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>سياسة الخصوصية — Ayez | Privacy Policy — Ayez</title>
+<meta name="description" content="سياسة خصوصية تطبيق Ayez — Ayez Privacy Policy" />
+<style>
+  :root {
+    --bg: #f4f7fb;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #4b5563;
+    --accent: #2c919b;
+    --border: #e5e7eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #05070d;
+      --card: #0d1524;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #6cd1db;
+      --border: #1f2937;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.9;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 18px 64px; }
+  header { text-align: center; padding: 24px 0 8px; }
+  header h1 { margin: 0; font-size: 30px; font-weight: 900; color: var(--accent); }
+  .updated { color: var(--muted); font-size: 14px; margin-top: 6px; }
+  .lang-switch { display: flex; justify-content: center; gap: 8px; margin: 18px 0 26px; }
+  .lang-switch button {
+    font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+    padding: 8px 20px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--card); color: var(--text);
+  }
+  .lang-switch button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  section {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 20px 22px; margin-bottom: 14px;
+  }
+  section h2 { margin: 0 0 8px; font-size: 18px; font-weight: 800; }
+  section p { margin: 0; color: var(--muted); font-size: 15px; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+  [hidden] { display: none !important; }
+</style>
 </head>
 <body>
+<div class="wrap">
+  <header>
+    <h1>Ayez</h1>
+    <div class="updated" id="updated-line">آخر تحديث: 11 ديسمبر 2026</div>
+  </header>
 
-    <div class="container">
-        <div class="header">
-            <h1>سياسة الخصوصية</h1>
-            <p>تطبيق Ayez</p>
-        </div>
+  <div class="lang-switch">
+    <button type="button" id="btn-ar" class="active" onclick="setLang('ar')">العربية</button>
+    <button type="button" id="btn-en" onclick="setLang('en')">English</button>
+  </div>
 
-        <div class="content">
-            <section>
-                <h2>مقدمة</h2>
-                <p>نحن في تطبيقنا نأخذ خصوصية بياناتك على محمل الجد. توضح سياسة الخصوصية هذه كيف نقوم بجمع، استخدام، حماية، ومشاركة معلوماتك الشخصية عند استخدامك لخدماتنا. نلتزم التزاماً كاملاً بحماية حقوقك وضمان سرية بياناتك بما يتوافق مع القوانين واللوائح المعمول بها.</p>
-            </section>
+  <!-- ================= Arabic ================= -->
+  <main id="content-ar" lang="ar" dir="rtl">
+    <section>
+      <h2>١. مقدمة</h2>
+      <p>تطبيق Ayez هو منشئ سير ذاتية وبطاقات وفواتير يعمل بالكامل على جهازك. توضح هذه السياسة ما يتم التعامل معه من بيانات عند استخدام التطبيق، وكيف تتم حمايته.</p>
+    </section>
+    <section>
+      <h2>٢. البيانات المحفوظة على جهازك</h2>
+      <p>جميع البيانات التي تدخلها (السيرة الذاتية، الفواتير، البطاقات، المسودات، والإعدادات) تُحفظ محليًا على جهازك فقط باستخدام التخزين المحلي للتطبيق. لا تُرفع هذه البيانات إلى أي خادم، ولا نملك نسخة منها، ولا يمكننا الوصول إليها.</p>
+    </section>
+    <section>
+      <h2>٣. الإعلانات</h2>
+      <p>يعرض التطبيق إعلانات من Google AdMob. لجلب الإعلانات وعرضها، قد يجمع AdMob وشركاؤه معرّفات إعلانية (مثل معرّف الإعلان على الجهاز)، ومعلومات تقنية عن الجهاز والاتصال، وبيانات تقريبية عن الموقع. يمكنك الحد من ذلك من إعدادات جهازك (إعادة تعيين معرّف الإعلان أو إلغاء التتبع). تظهر الإعلانات فقط عند اتصالك بالإنترنت، وتختفي تلقائيًا عند انقطاعه.</p>
+    </section>
+    <section>
+      <h2>٤. مشاركة البيانات</h2>
+      <p>لا نبيع بياناتك ولا نشاركها مع أي طرف ثالث لأغراض تسويقية من جانبنا. الاستثناء الوحيد هو ما يجمعه مزود الإعلانات (Google AdMob) وفق سياسة خصوصيته عند عرض الإعلانات. روابط التواصل الظاهرة في التطبيق تفتح صفحات خارجية في متصفحك وتخضع لسياسات تلك المنصات.</p>
+    </section>
+    <section>
+      <h2>٥. حذف البيانات</h2>
+      <p>أنت المتحكم الكامل في بياناتك: يمكنك حذف بيانات السيرة الذاتية من الإعدادات، أو مسح كل بيانات التطبيق من زر «مسح كل بيانات التطبيق». كما يؤدي إلغاء تثبيت التطبيق إلى حذف كل البيانات المحلية نهائيًا.</p>
+    </section>
+    <section>
+      <h2>٦. خصوصية الأطفال</h2>
+      <p>التطبيق غير موجه للأطفال دون 13 عامًا، ولا نجمع عن قصد بيانات من الأطفال. إذا كنت ولي أمر وترى أن طفلك قد زوّدنا ببيانات، تواصل معنا لحذفها.</p>
+    </section>
+    <section>
+      <h2>٧. التغييرات والتواصل</h2>
+      <p>قد نحدّث هذه السياسة من وقت لآخر، وسيظهر أي تغيير داخل التطبيق في هذه الصفحة مع تاريخ التحديث. لأي استفسار عن الخصوصية، تواصل معنا عبر روابط التواصل الموجودة في صفحة الإعدادات داخل التطبيق (<a href="https://t.me/mohamedabdelfattah4" target="_blank" rel="noopener">تيليجرام</a>).</p>
+    </section>
+  </main>
 
-            <section>
-                <h2>المعلومات التي نجمعها</h2>
-                <p>نقوم بجمع أنواع مختلفة من المعلومات لتحسين تقديم خدماتنا لك، وتشمل:</p>
-                <ul>
-                    <li><strong>معلومات الحساب:</strong> مثل الاسم، عنوان البريد الإلكتروني، رقم الهاتف، والصورة الشخصية (إذا قمت بتسجيل الدخول عبر حسابات خارجية مثل جوجل).</li>
-                    <li><strong>معلومات التوصيل:</strong> العناوين التي تقوم بإضافتها لتوصيل الطلبات وتفاصيل الموقع الجغرافي.</li>
-                    <li><strong>بيانات الاستخدام:</strong> تفاصيل حول كيفية تفاعلك مع التطبيق، مثل المنتجات المفضلة، سجل الطلبات، وعمليات البحث.</li>
-                    <li><strong>بيانات الجهاز:</strong> معلومات عن الجهاز المستخدم، نظام التشغيل، وعنوان الـ IP لأغراض أمنية وتحسين الأداء.</li>
-                </ul>
-  </section>
-          <section>
-                <h2>كيف نستخدم معلوماتك؟</h2>
-                <p>تُستخدم المعلومات التي نجمعها للأغراض التالية:</p>
-                <ul>
-                    <li>تسهيل وتسريع عمليات الشراء وتوصيل الطلبات إلى عنوانك بدقة.</li>
-                    <li>تخصيص تجربتك وعرض المنتجات أو العروض التي تتناسب مع اهتماماتك.</li>
-                    <li>التواصل معك بخصوص طلباتك، أو لإرسال تحديثات هامة وإشعارات إدارية.</li>
-                    <li>تحسين جودة التطبيق وتطوير ميزات جديدة بناءً على تحليلات الاستخدام.</li>
-                    <li>حماية التطبيق من عمليات الاحتيال وضمان أمان المعاملات.</li>
-                </ul>
-            </section>
+  <!-- ================= English ================= -->
+  <main id="content-en" lang="en" dir="ltr" hidden>
+    <section>
+      <h2>1. Introduction</h2>
+      <p>Ayez is a CV, cards and invoices maker that runs entirely on your device. This policy explains what data is handled when you use the app and how it is protected.</p>
+    </section>
+    <section>
+      <h2>2. Data stored on your device</h2>
+      <p>All data you enter (CVs, invoices, cards, drafts and settings) is stored locally on your device only, using the app's local storage. This data is never uploaded to any server; we hold no copy of it and cannot access it.</p>
+    </section>
+    <section>
+      <h2>3. Advertising</h2>
+      <p>The app shows ads served by Google AdMob. To fetch and display ads, AdMob and its partners may collect advertising identifiers (such as the device advertising ID), technical device and connection information, and approximate location data. You can limit this from your device settings (reset advertising ID or opt out of tracking). Ads appear only while you are online and disappear automatically when the connection drops.</p>
+    </section>
+    <section>
+      <h2>4. Data sharing</h2>
+      <p>We do not sell your data or share it with any third party for our own marketing. The only exception is what the ad provider (Google AdMob) collects under its own privacy policy when showing ads. Social links in the app open external pages in your browser and are governed by those platforms' policies.</p>
+    </section>
+    <section>
+      <h2>5. Deleting your data</h2>
+      <p>You fully control your data: delete CV data from Settings, or erase all app data with the "Erase all app data" button. Uninstalling the app permanently deletes all locally stored data.</p>
+    </section>
+    <section>
+      <h2>6. Children's privacy</h2>
+      <p>The app is not directed at children under 13, and we do not knowingly collect data from children. If you are a parent/guardian and believe your child has provided us data, contact us so we can delete it.</p>
+    </section>
+    <section>
+      <h2>7. Changes and contact</h2>
+      <p>We may update this policy from time to time; any change will appear in this page inside the app with its updated date. For any privacy question, reach us via the social links in the Settings page inside the app (<a href="https://t.me/mohamedabdelfattah4" target="_blank" rel="noopener">Telegram</a>).</p>
+    </section>
+  </main>
 
-            <section>
-                <h2>مشاركة المعلومات مع أطراف ثالثة</h2>
-                <p>نحن لا نقوم ببيع أو تأجير معلوماتك الشخصية لأي جهات خارجية. قد نشارك بعض البيانات الضرورية فقط مع شركائنا الموثوقين (مثل مندوبي التوصيل ومزودي خدمات الدفع) حصرياً لغرض إتمام طلبك. نُلزم جميع شركائنا بمعايير صارمة للحفاظ على سرية بياناتك.</p>
-            </section>
+  <footer>Ayez © 2026</footer>
+</div>
 
-            <section>
-                <h2>حماية وتخزين البيانات</h2>
-                <p>نستخدم أحدث تقنيات التشفير وبروتوكولات الأمان القياسية لحماية بياناتك من الوصول غير المصرح به، التعديل، الإفصاح، أو الإتلاف. يتم تخزين بياناتك على خوادم سحابية آمنة ومحمية بالكامل.</p>
-            </section>
-
-            <section>
-                <h2>حقوقك وصلاحياتك</h2>
-                <p>بصفتك مستخدماً، لك الحق في:</p>
-                <ul>
-                    <li>الوصول إلى بياناتك وتحديثها في أي وقت عبر إعدادات الملف الشخصي.</li>
-                    <li>طلب حذف حسابك وكافة البيانات المرتبطة به نهائياً وبدون رجعة عبر خيار "حذف الحساب" الموجود في التطبيق.</li>
-                    <li>إلغاء الاشتراك في الرسائل الترويجية والإشعارات غير الأساسية.</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>التعديلات على هذه السياسة</h2>
-                <p>نحتفظ بالحق في تحديث أو تعديل سياسة الخصوصية هذه في أي وقت. سيتم إشعارك بأي تغييرات جوهرية تطرأ على هذه السياسة من خلال التطبيق أو عبر البريد الإلكتروني. استمرارك في استخدام التطبيق بعد أي تعديل يُعتبر موافقة منك على السياسة المُحدثة.</p>
-            </section>
-
-            <section>
-                <h2>تواصل معنا</h2>
-                <p>إذا كان لديك أي أسئلة، استفسارات، أو مخاوف تتعلق بسياسة الخصوصية أو طريقة تعاملنا مع بياناتك، يُرجى عدم التردد في التواصل معنا عبر قسم "المساعدة" أو من خلال المحادثة المباشرة مع الإدارة المتاحة في التطبيق.</p>
-            </section>
-        </div>
-    </div>
-
+<script>
+  function setLang(lang) {
+    var ar = lang === 'ar';
+    document.documentElement.lang = lang;
+    document.documentElement.dir = ar ? 'rtl' : 'ltr';
+    document.getElementById('content-ar').hidden = !ar;
+    document.getElementById('content-en').hidden = ar;
+    document.getElementById('btn-ar').classList.toggle('active', ar);
+    document.getElementById('btn-en').classList.toggle('active', !ar);
+    document.getElementById('updated-line').textContent = ar
+      ? 'آخر تحديث: 11 ديسمبر 2026'
+      : 'Last updated: December 11, 2026';
+    try { localStorage.setItem('ayez-policy-lang', lang); } catch (e) {}
+  }
+  try {
+    var saved = localStorage.getItem('ayez-policy-lang');
+    if (saved === 'en' || saved === 'ar') setLang(saved);
+    else if ((navigator.language || '').toLowerCase().indexOf('ar') !== 0) setLang('en');
+  } catch (e) {}
+</script>
 </body>
 </html>
